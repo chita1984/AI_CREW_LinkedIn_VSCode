@@ -1,5 +1,9 @@
 # Autonomous LinkedIn Content Manager
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://aicrewlinkedinvscode-lshx4rjxnvxewdznforzk6.streamlit.app/)
+
+**Live app:** https://aicrewlinkedinvscode-lshx4rjxnvxewdznforzk6.streamlit.app/
+
 This CrewAI application researches a niche, drafts and critiques a LinkedIn
 post, optimizes it, then returns a publishing brief. It prepares content and
 timing recommendations; it does not publish or schedule posts on LinkedIn.
@@ -62,3 +66,6 @@ you add authentication before exposing it to a network.
    Do not commit credentials or `.streamlit/secrets.toml`. The dashboard reads
    these values from Streamlit secrets; local runs continue to use `.env`.
 4. Deploy the app and use its Streamlit-provided URL.
+
+The deployed instance for this repository is available at
+https://aicrewlinkedinvscode-lshx4rjxnvxewdznforzk6.streamlit.app/.
